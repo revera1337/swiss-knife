@@ -353,6 +353,10 @@ struct ContentView: View {
                         walletCardSection
                     }
 
+                    if selectedExploit == .worseQuery || selectedExploit == .hotd0g {
+                        forceDuoSection
+                    }
+
                     dataCenterSection
 
                     actionsSection
@@ -954,6 +958,18 @@ struct ContentView: View {
                     self.dopamineErrorMessage = error.localizedDescription
                     ExploitLog.error("Dopamine", "Запуск не удался: \(error.localizedDescription)")
                 }
+            }
+        }
+    }
+
+    private var forceDuoSection: some View {
+        Section(header: CustomSectionHeader(title: "iPhone Duo / iOS 27", icon: "iphone.gen3.radiowaves.left.and.right")) {
+            NavigationLink { ForceDuoView(mgr: mgr) } label: {
+                ActionRowLabel(
+                    title: "Force Duo (интерфейс iOS 27)",
+                    subtitle: "Заставить приложения использовать новый адаптивный интерфейс iPhone Duo вместо iPad-раскладки",
+                    systemImage: "iphone.gen3.radiowaves.left.and.right", tint: .pink
+                )
             }
         }
     }

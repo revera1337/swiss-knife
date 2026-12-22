@@ -135,6 +135,10 @@ headers and license terms remain applicable to their respective modules.
     - DeviceKit (https://github.com/devicekit/DeviceKit) — hardware identifiers.
     - iOS Resolution (https://www.ios-resolution.com/) — display dimensions.
 
+20. Force Duo (iPhone Duo / iOS 27 adaptive UI)
+    - 34306 (https://github.com/34306) — ForceDuoApp, the original LaunchServices
+      SDK-version patcher this module is ported from (GPL-3.0).
+
 All third-party names and trademarks belong to their respective owners.
 Swiss Knife is not affiliated with or endorsed by Apple Inc. or any of the
 upstream authors listed above.
