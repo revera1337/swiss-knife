@@ -1,0 +1,30 @@
+{
+ "fork-d64255758-ux": {
+  "base": "ec327b2a8b83ad4eaa5ee276231f211ec52864a1",
+  "errors": [
+   "/Users/runner/work/swiss-knife/swiss-knife/Swiss Knife/Exploits/Hotd0g/GestaltEditor.swift:5:13: error: type 'GestaltEditor' does not conform to protocol 'ObservableObject'",
+   "<unknown>:0: error: static subscript 'subscript(_enclosingInstance:wrapped:storage:)' is not available due to missing import of defining module 'Combine'",
+   "<unknown>:0: error: static subscript 'subscript(_enclosingInstance:wrapped:storage:)' is not available due to missing import of defining module 'Combine'"
+  ],
+  "sha": "801f4062290f317914fa885f19041e75f26e1904",
+  "status": "fail"
+ },
+ "fork-ghstlilyy": {
+  "base": "b877aac11bd2aecd19bb83a8e9ce837f2a44166e",
+  "errors": [],
+  "sha": "cd29a180beee5f1de2317ad23e33001a259cc8bb",
+  "status": "pass"
+ },
+ "fork-kas4del": {
+  "base": "d27ef3741ae016a6de4c485679df7274d4da81e8",
+  "errors": [],
+  "sha": "e9c1f879f98af936f106375613ab9976c51059ba",
+  "status": "pass"
+ },
+ "fork-wbvj97phmj-ops": {
+  "base": "74983281459d289f1a46003a954a2344b9ca7767",
+  "errors": [],
+  "sha": "40ed97999449a9bff5008b9118bc211ae22c0cea",
+  "status": "pass"
+ }
+}
